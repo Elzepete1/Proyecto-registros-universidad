@@ -1,0 +1,5 @@
+registro(1003, fuera, 0, 0).
+registro(1004, fuera, 0, 0).
+registro(1005, fuera, 0, 0).
+registro(1001, fuera, 842, 1025).
+registro(1002, dentro, 600, 0).
